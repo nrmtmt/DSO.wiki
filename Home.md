@@ -26,7 +26,49 @@ You can also use static Initialization class to automatically get proper scope o
 JyeScope scope = DSO.Initialization.GetScope(SerialPortAdapter Adapter)
 ```
 ## IScope interface overview:
--to be continued
+JyeTech scope class implements IScope interface:
+
+``` C#
+ public interface IScope
+
+    {
+        event EventHandler NewDataInBuffer;
+        bool Destroy();
+        bool Connect();
+        bool Disconnect();
+        bool StartCapture();
+        bool StopCapture();
+        string ScopeName { get; }
+        IParameter<float> CurrentVoltageLimit { get; }
+        List<IParameter<Config.Timebase>> AvailableTimebaseSettings { get; }
+        List<IParameter<Config.Coupling>> AvailableCoupleSettings { get; }
+        List<IParameter<Config.Slope>> AvailableTriggerSlopeSettings { get; }
+        List<IParameter<Config.VerticalSensitivity>> AvailableSenitivitySettings { get; }
+        List<IParameter<Config.TriggerMode>> AvailableTriggerModeSettings { get; }
+        List<IParameter<Config.RecordLength>> AvailableRecordLength { get; }
+
+        IParameter<Config.Timebase> TimeBase { get; set; }
+        IParameter<Config.Coupling> Couple { get; set; }
+        IParameter<Config.Slope> TriggerSlope { get; set; }
+        IParameter<Config.VerticalSensitivity> Sensitivity { get; set; }
+        IParameter<Config.TriggerMode> TriggerMode { get; set; }
+        IParameter<Config.RecordLength> RecordLength { get; set; }
+        int TriggerPosition { get; set; }
+        float TriggerLevel { get; set; }
+    }
+```
+where IParameter is: 
+``` C#
+public interface IParameter<T>
+    {
+        string ParameterName { get; }
+        string ParameterValue { get; }
+        string ParameterUnit { get; }
+        bool IsReadOnly { get; }
+        T GetParameter { get; }
+    }
+```
+
 
 
 
