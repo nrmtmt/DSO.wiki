@@ -6,7 +6,7 @@ This library is intended to work with variety of JyeTech scopes. It has simple i
 * DSO112A - partially supported (scope has bugs in serial interface)
 * Other JyeScope scopes that support serial interface (DSO094, DSO082 etc.) should work in DSO068 mode but this is untested.
 ## How to initialize:
-First you need to create SerialPortAdapter object.  SerialPortAdapter implements IStreamResource interface.<br>
+First you need to create SerialPortAdapter object.<br>
 ``` C#
 SerialPortAdapter Adapter = new SerialPortAdapter(SerialPort serialPort)
 ```
