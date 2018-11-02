@@ -72,11 +72,11 @@ public interface IParameter<T>
 ### event EventHandler NewDataInBuffer;
 This is event fired when there are new data readed in buffer. Values are in same units as `CurrentVoltageLimit`.<br> Sender object is `float[]` array. <br><br>
 <b>Register to the event:</b><br>
-```
+``` C#
 scope.NewDataInBuffer += Scope_NewDataInBuffer;
 ```
 <b>Read data from event sender:</b><br>
-```
+``` C#
 private void Scope_NewDataInBuffer(object sender, EventArgs e)
         {
             float[] values = ((float[])sender).Select(x => (float)x).ToArray();
@@ -86,7 +86,7 @@ private void Scope_NewDataInBuffer(object sender, EventArgs e)
 ### bool Destroy();
 ### bool Connect();
 Command to connect with scope. Returns true if connection is succesfull. After invoking this command, all scope parameters and fields are filled with proper values supported by scope. Also current measurements are getting read and at this point you can receive measurements and control scope via PC.
-```
+``` C#
 scope.Connect();
 ```
 ### bool Disconnect();
@@ -104,21 +104,23 @@ scope.Connect();
 ### float TriggerLevel { get; set; }
 ## Exceptions
 ### ScopeNotRecognizedException
-Throwns by Initialization class<br>
-```
+Throwns by ```Initialization``` class<br>
+``` C#
 throw new ScopeNotRecognizedException($"Scope not recognized. Returned scope type: {(int)Ready.ScopeType}.");
 ```
 Exception is being thrown when scope is not recognized but it somehow responds to standard jyeScope commands. At that point you can manually create JyeScope object (DSO068 or DSO112, but DSO068 is more generic so it's better to choose it first) and check if you can control scope.
 ### ScopeNotSupportedException
-```
+Throwns by ```Initialization``` class<br>
+``` C#
 throw new ScopeNotSupportedException($"Scope recognized but not supported. Returned scope type: {(int)Ready.ScopeType}.");
 ```
 Exception is being thrown when scope is recognized but not yet implemented (this is the case of DSO082, DSO094). You can try to treat them as DSO068 scope.
 ### ScopeNotDetectedException
-```
+Throwns by ```Initialization``` class<br>
+``` C#
 throw new ScopeNotDetectedException("Scope not detected.");
 ```
-Exception is throw while object is not correctly responds while trying to establish connection or there is no response at all.
+Exception is thrown while object is not correctly responds while trying to establish connection or there is no response at all.
 ### ParametersNotSetException
 ### FrameNotAcknowledgedException
 ### InvalidDataFrameException
