@@ -70,11 +70,14 @@ public interface IParameter<T>
 ```
 
 ## event EventHandler NewDataInBuffer;
-This is event fired when there are new data readed in buffer. Values are in same units as `CurrentVoltageLimit`.<br> Sender object is `float[]` array. <br>
+This is event fired when there are new data readed in buffer. Values are in same units as `CurrentVoltageLimit`.<br> Sender object is `float[]` array. <br><br>
 <b>Register to the event:</b><br>
-```scope.NewDataInBuffer += Scope_NewDataInBuffer;```
+```
+scope.NewDataInBuffer += Scope_NewDataInBuffer;
+```
 <b>Read data from event sender:</b><br>
-```private void Scope_NewDataInBuffer(object sender, EventArgs e)
+```
+private void Scope_NewDataInBuffer(object sender, EventArgs e)
         {
             float[] values = ((float[])sender).Select(x => (float)x).ToArray();
         }
