@@ -103,22 +103,22 @@ scope.Connect();
 ### int TriggerPosition { get; set; }
 ### float TriggerLevel { get; set; }
 ## Exceptions
-###ScopeNotRecognizedException
+### ScopeNotRecognizedException
 Throwns by Initialization class<br>
 ```throw new ScopeNotRecognizedException($"Scope not recognized. Returned scope type: {(int)Ready.ScopeType}.");
 ```
 Exception is being thrown when scope is not recognized but it somehow responds to standard jyeScope commands. At that point you can manually create JyeScope object (DSO068 or DSO112, but DSO068 is more generic so it's better to choose it first) and check if you can control scope.
-###ScopeNotSupportedException
+### ScopeNotSupportedException
 ```throw new ScopeNotSupportedException($"Scope recognized but not supported. Returned scope type: {(int)Ready.ScopeType}.");
 ```
 Exception is being thrown when scope is recognized but not yet implemented (this is the case of DSO082, DSO094). You can try to treat them as DSO068 scope.
-###ScopeNotDetectedException
+### ScopeNotDetectedException
 ```throw new ScopeNotDetectedException("Scope not detected.");
 ```
 Exception is throw while object is not correctly responds while trying to establish connection or there is no response at all.
-###ParametersNotSetException
-###FrameNotAcknowledgedException
-###InvalidDataFrameException
+### ParametersNotSetException
+### FrameNotAcknowledgedException
+### InvalidDataFrameException
 
 
 
