@@ -99,7 +99,7 @@ scope.Connect();
 ### List<IParameter<Config.Slope>> AvailableTriggerSlopeSettings { get; }<br>
 ### List<IParameter<Config.VerticalSensitivity>> AvailableSenitivitySettings { get; }<br>IParameter<Config.VerticalSensitivity> Sensitivity { get; set; }
 ### List<IParameter<Config.TriggerMode>> AvailableTriggerModeSettings { get; }<br>IParameter<Config.TriggerMode> TriggerMode { get; set; }
-### IParameter<Config.RecordLength> RecordLength { get; set; }<br>IParameter<Config.RecordLength> RecordLength { get; set; }
+### List<IParameter<Config.RecordLength>> AvailableRecordLength { get; }<br>IParameter<Config.RecordLength> RecordLength { get; set; }
 ### int TriggerPosition { get; set; }
 ### float TriggerLevel { get; set; }
 
