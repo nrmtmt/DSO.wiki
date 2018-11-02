@@ -85,6 +85,10 @@ private void Scope_NewDataInBuffer(object sender, EventArgs e)
 
 ### bool Destroy();
 ### bool Connect();
+Command to connect with scope. Returns true if connection is succesfull. After invoking this command, all scope parameters and fields are filled with proper values supported by scope. Also current measurements are getting read and at this point you can receive measurements and control scope via PC.
+```
+scope.Connect();
+```
 ### bool Disconnect();
 ### bool StartCapture();
 ### bool StopCapture();
