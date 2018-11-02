@@ -69,7 +69,7 @@ public interface IParameter<T>
     }
 ```
 
-# event EventHandler NewDataInBuffer;
+### event EventHandler NewDataInBuffer;
 This is event fired when there are new data readed in buffer. Values are in same units as `CurrentVoltageLimit`.<br> Sender object is `float[]` array. <br><br>
 <b>Register to the event:</b><br>
 ```
@@ -83,21 +83,21 @@ private void Scope_NewDataInBuffer(object sender, EventArgs e)
         }
 ```
 
-# bool Destroy();
-# bool Connect();
-# bool Disconnect();
-# bool StartCapture();
-# bool StopCapture();
-# string ScopeName { get; }
-# IParameter<float> CurrentVoltageLimit { get; }
-# List<IParameter<Config.Timebase>> AvailableTimebaseSettings { get; }<br>IParameter<Config.Timebase> TimeBase { get; set; }
-# List<IParameter<Config.Coupling>> AvailableCoupleSettings { get; }<br>IParameter<Config.Coupling> Couple { get; set; }
-# List<IParameter<Config.Slope>> AvailableTriggerSlopeSettings { get; }<br>
-# List<IParameter<Config.VerticalSensitivity>> AvailableSenitivitySettings { get; }<br>IParameter<Config.VerticalSensitivity> Sensitivity { get; set; }
-# List<IParameter<Config.TriggerMode>> AvailableTriggerModeSettings { get; }<br>IParameter<Config.TriggerMode> TriggerMode { get; set; }
-# IParameter<Config.RecordLength> RecordLength { get; set; }<br>IParameter<Config.RecordLength> RecordLength { get; set; }
-# int TriggerPosition { get; set; }
-# float TriggerLevel { get; set; }
+### bool Destroy();
+### bool Connect();
+### bool Disconnect();
+### bool StartCapture();
+### bool StopCapture();
+### string ScopeName { get; }
+### IParameter<float> CurrentVoltageLimit { get; }
+### List<IParameter<Config.Timebase>> AvailableTimebaseSettings { get; }<br>IParameter<Config.Timebase> TimeBase { get; set; }
+### List<IParameter<Config.Coupling>> AvailableCoupleSettings { get; }<br>IParameter<Config.Coupling> Couple { get; set; }
+### List<IParameter<Config.Slope>> AvailableTriggerSlopeSettings { get; }<br>
+### List<IParameter<Config.VerticalSensitivity>> AvailableSenitivitySettings { get; }<br>IParameter<Config.VerticalSensitivity> Sensitivity { get; set; }
+### List<IParameter<Config.TriggerMode>> AvailableTriggerModeSettings { get; }<br>IParameter<Config.TriggerMode> TriggerMode { get; set; }
+### IParameter<Config.RecordLength> RecordLength { get; set; }<br>IParameter<Config.RecordLength> RecordLength { get; set; }
+### int TriggerPosition { get; set; }
+### float TriggerLevel { get; set; }
 
 
 
