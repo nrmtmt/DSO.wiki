@@ -79,7 +79,7 @@ scope.NewDataInBuffer += Scope_NewDataInBuffer;
 ``` C#
 private void Scope_NewDataInBuffer(object sender, EventArgs e)
         {
-            float[] values = ((float[])sender).Select(x => (float)x).ToArray();
+            float[] values = (float[])sender;
         }
 ```
 
