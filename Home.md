@@ -1,6 +1,8 @@
 # Welcome to the DSO project wiki!
 ## Introduction:
 This library is intended to work with variety of JyeTech scopes. It has simple interface and can be easily added to other projects. More information below.
+## System requirements:
+This library needs .NET framework v4.0 and above. So it can run under all version of Windows starting from Windows XP.
 ## Supported models:
 * DSO068 - fully supported
 * DSO112A - partially supported (scope has bugs in serial interface)
