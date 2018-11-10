@@ -122,7 +122,7 @@ Throwns by ```Initialization``` class<br>
 ``` C#
 throw new ScopeNotDetectedException("Scope not detected.");
 ```
-Exception is thrown while object is not correctly responds while trying to establish connection or there is no response at all.
+Exception is thrown when object is not correctly responds while trying to establish connection or there is no response at all.
 ### ParametersNotSetException
 ### FrameNotAcknowledgedException
 ### InvalidDataFrameException
