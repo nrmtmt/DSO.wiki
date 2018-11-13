@@ -32,7 +32,6 @@ JyeTech scope class implements IScope interface:
 
 ``` C#
  public interface IScope
-
     {
         event EventHandler NewDataInBuffer;
         bool Destroy();
@@ -42,12 +41,15 @@ JyeTech scope class implements IScope interface:
         bool StopCapture();
         string ScopeName { get; }
         IParameter<float> CurrentVoltageLimit { get; }
+        IParameter<int> DataSamplesPerDiv { get; }
+
         List<IParameter<Config.Timebase>> AvailableTimebaseSettings { get; }
         List<IParameter<Config.Coupling>> AvailableCoupleSettings { get; }
         List<IParameter<Config.Slope>> AvailableTriggerSlopeSettings { get; }
         List<IParameter<Config.VerticalSensitivity>> AvailableSenitivitySettings { get; }
         List<IParameter<Config.TriggerMode>> AvailableTriggerModeSettings { get; }
         List<IParameter<Config.RecordLength>> AvailableRecordLength { get; }
+
 
         IParameter<Config.Timebase> TimeBase { get; set; }
         IParameter<Config.Coupling> Couple { get; set; }
@@ -96,6 +98,7 @@ scope.Connect();
 ### bool StopCapture();
 ### string ScopeName { get; }
 ### IParameter<float> CurrentVoltageLimit { get; }
+### IParameter<int> DataSamplesPerDiv { get; }
 ### List<IParameter<Config.Timebase>> AvailableTimebaseSettings { get; }<br>IParameter<Config.Timebase> TimeBase { get; set; }
 ### List<IParameter<Config.Coupling>> AvailableCoupleSettings { get; }<br>IParameter<Config.Coupling> Couple { get; set; }
 ### List<IParameter<Config.Slope>> AvailableTriggerSlopeSettings { get; }<br>
