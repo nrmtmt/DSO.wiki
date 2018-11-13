@@ -127,8 +127,11 @@ throw new ScopeNotDetectedException("Scope not detected.");
 ```
 Exception is thrown when object is not correctly responds while trying to establish connection or there is no response at all.
 ### ParametersNotSetException
+Exception is thrown while setting parameter (for example Timebase) to scope failed.
 ### FrameNotAcknowledgedException
+Exception is thrown when there is no acknowledgement from scope that it received command. (This exception is internal and shouldn't being thrown outside. If this situation happen this must be considered as a bug in library).
 ### InvalidDataFrameException
+Exception is being thrown when DataFrame cannot be created from current buffer. (This exception is internal and shouldn't being thrown outside. If this situation happen this must be considered as a bug in library).
 
 
 
