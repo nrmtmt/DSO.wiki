@@ -128,18 +128,16 @@ Return current value of data samples per division.
 ``` C#
 int samplesPerDiv = DataSamplesPerDiv.GetParameter();
 ```
-### List<IParameter<Config.Timebase>> AvailableTimebaseSettings { get; }<br>IParameter<Config.Timebase> TimeBase { get; set; }
-List of parameters contains all parameters that are supported by scope. You can select exact object from that list and set that parameter to scope.
+### List<IParameter<(setting)>> AvailableTimebaseSettings { get; }<br>IParameter<(setting)> setting { get; set; }
+List of parameters contains all available settings of that parameter supported by scope. You can select exact object from that list and set that parameter to scope. Below is example showing selecting desird timebase from list and assign it to correct scope field. Every other parameter that you can choose from list work in same manner.
 ``` C#
 Scope.Timebase = AvailableTimebaseSettings[1];
 ```
-
-### List<IParameter<Config.Coupling>> AvailableCoupleSettings { get; }<br>IParameter<Config.Coupling> Couple { get; set; }
-### List<IParameter<Config.Slope>> AvailableTriggerSlopeSettings { get; }<br>
-### List<IParameter<Config.VerticalSensitivity>> AvailableSenitivitySettings { get; }<br>IParameter<Config.VerticalSensitivity> Sensitivity { get; set; }
-### List<IParameter<Config.TriggerMode>> AvailableTriggerModeSettings { get; }<br>IParameter<Config.TriggerMode> TriggerMode { get; set; }
-### List<IParameter<Config.RecordLength>> AvailableRecordLength { get; }<br>IParameter<Config.RecordLength> RecordLength { get; set; }
 ### int TriggerPosition { get; set; }
+Trigger position in percentage of buffer. For exapmple if you set trigger position to 50 it would mean that signal is triggered exactly in the middle of buffer
+``` C#
+Scope.TriggerPosition = 50;
+```
 ### float TriggerLevel { get; set; }
 Actual trigger level of scope. Units are same as in CurretVoltageLimit
 ``` C#
