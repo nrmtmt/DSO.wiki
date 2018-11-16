@@ -75,7 +75,7 @@ public interface IParameter<T>
 All Booleans values returns true if command is executed succesfully.
 
 ### event EventHandler NewDataInBuffer;
-This is event fired when there are new data readed in buffer. Values are in same units as `CurrentVoltageLimit`.<br> Sender object is `float[]` array. <br><br>
+This is event fired when there are new data readed in buffer. <br> Sender object is `float[]` array. Values are in same units as `CurrentVoltageLimit`. <br><br>
 <b>Register to the event:</b><br>
 ``` C#
 scope.NewDataInBuffer += Scope_NewDataInBuffer;
