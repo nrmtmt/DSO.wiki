@@ -128,8 +128,8 @@ Return current value of data samples per division.
 ``` C#
 int samplesPerDiv = DataSamplesPerDiv.GetParameter();
 ```
-### List<IParameter<(setting)>> SomeParameter { get; }<br>IParameter<(setting)> setting { get; set; }
-List of parameters contains all available settings of that parameter supported by scope. You can select exact object from that list and set that parameter to scope. Below is example showing select desired timebase from list and assign it to correct scope field. Every other parameter that you can choose from list work in same manner.
+### List<IParameter<(setting)>> Setting { get; }<br>IParameter<(setting)> Setting { get; set; }
+List of IParameter objects that corresponds to all available settings of that parameter supported by scope. You can select exact object from that list and set it to appropriate parameter of scope. Below is example showing select desired timebase from list and assign it to correct scope field. Every other parameter that you can choose from list work in same manner.
 ``` C#
 Scope.Timebase = AvailableTimebaseSettings[1];
 ```
