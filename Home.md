@@ -50,7 +50,6 @@ JyeScope class implements IScope interface:
         List<IParameter<Config.TriggerMode>> AvailableTriggerModeSettings { get; }
         List<IParameter<Config.RecordLength>> AvailableRecordLength { get; }
 
-
         IParameter<Config.Timebase> TimeBase { get; set; }
         IParameter<Config.Coupling> Couple { get; set; }
         IParameter<Config.Slope> TriggerSlope { get; set; }
