@@ -28,7 +28,7 @@ You can also use static Initialization class to automatically get proper scope o
 IScope scope = DSO.Initialization.GetScope(SerialPortAdapter Adapter)
 ```
 ## IScope interface overview:
-JyeTech scope class implements IScope interface:
+JyeScope class implements IScope interface:
 
 ``` C#
  public interface IScope
