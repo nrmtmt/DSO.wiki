@@ -13,19 +13,19 @@ First you need to create SerialPortAdapter object.<br>
 SerialPortAdapter Adapter = new SerialPortAdapter(SerialPort serialPort)
 ```
 Where `SerialPort` is `System.IO.Ports.SerialPort` port of JyeScope device.
-After creating port you can create scope object. All scopes that are supported inherites from abstract JyeScope class. You can manually initialize scope as shown below:<br>
+After creating port you can create scope object. All scopes that are supported inherites from abstract JyeScope class that implement IScope interface. You can manually initialize scope as shown below:<br>
 ``` C#
-JyeScope scope = new DSO.DSO068(SerialPortAdapter Adapter)
+IScope scope = new DSO.DSO068(SerialPortAdapter Adapter)
 ```
 or <br>
 ``` C#
-JyeScope scope = new DSO.DSO112(SerialPortAdapter Adapter)
+IScope scope = new DSO.DSO112(SerialPortAdapter Adapter)
 ```
 where `SerialPortAdapter` is object that use `IStreamResource` interface
 
 You can also use static Initialization class to automatically get proper scope object:<br> 
 ``` C#
-JyeScope scope = DSO.Initialization.GetScope(SerialPortAdapter Adapter)
+IScope scope = DSO.Initialization.GetScope(SerialPortAdapter Adapter)
 ```
 ## IScope interface overview:
 JyeTech scope class implements IScope interface:
