@@ -103,12 +103,12 @@ Scope exits from USB mode and also read from serial port is halted.
 scope.Disconnect();
 ```
 ### bool StartCapture();
-Scope enters USB mode. To use this command scope need to be connected.
+Scope enters USB mode. To use this command scope need to be connected. This command is mainly used for start capture data from scope after invoking StopCapture command.
 ``` C#
 scope.StartCapture();
 ```
 ### bool StopCapture();
-Scope exits from USB mode but read from serial port is not halted (scope is not disconnected).
+Scope exits from USB mode but read from serial port is not halted (scope is not disconnected). Useful for manually change parameters in scope. To resume capture use StartCapture command.
 ``` C#
 scope.StopCapture();
 ```
